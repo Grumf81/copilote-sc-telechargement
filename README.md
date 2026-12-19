@@ -2,6 +2,8 @@
 
 Français · [English](README.en.md)
 
+**Application gratuite, créée par un fan pour la communauté.**
+
 Un copilote qui vous écoute, appuie sur les touches dans Star Citizen et vous répond à voix haute.
 Tout tourne sur votre PC : reconnaissance vocale, voix et IA locale fonctionnent sans Internet.
 

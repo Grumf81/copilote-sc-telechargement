@@ -2,6 +2,8 @@
 
 [Français](README.md) · English
 
+**Free application, made by a fan for the community.**
+
 A copilot that listens to you, presses the keys in Star Citizen and answers out loud.
 Everything runs on your PC: speech recognition, voice and local AI work without Internet.
 
